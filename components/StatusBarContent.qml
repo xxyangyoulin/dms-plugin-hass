@@ -158,14 +158,6 @@ Item {
             model: pinnedEntitiesModel
             delegate: entityDelegate
         }
-
-        HaCount {
-            entityCount: root.entityCount
-            barThickness: root.barThickness
-            barConfig: root.barConfig
-            anchors.verticalCenter: parent.verticalCenter
-            visible: pinnedEntitiesModel.count === 0
-        }
     }
 
     // Vertical Layout
@@ -189,14 +181,6 @@ Item {
         Repeater {
             model: pinnedEntitiesModel
             delegate: entityDelegate
-        }
-
-        HaCount {
-            entityCount: root.entityCount
-            barThickness: root.barThickness
-            barConfig: root.barConfig
-            anchors.horizontalCenter: parent.horizontalCenter
-            visible: pinnedEntitiesModel.count === 0
         }
     }
 
