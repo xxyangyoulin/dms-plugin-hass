@@ -11,3 +11,5 @@ populate the entity icon picker with the full catalog.
 
 Only the icon names are used (to list selectable icons); glyphs are rendered by the
 Material Symbols font already shipped with DankMaterialShell.
+
+`home-assistant.svg` is from [Material Design Icons](https://github.com/Templarian/MaterialDesign), Apache License 2.0.

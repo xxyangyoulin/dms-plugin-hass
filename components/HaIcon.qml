@@ -3,7 +3,7 @@ import qs.Common
 import qs.Widgets
 import qs.DCommon.Widgets
 
-DIcon {
+DSVGIcon {
     id: root
 
     property int barThickness: 32
@@ -13,10 +13,11 @@ DIcon {
     property bool showHomeIcon: true
     property string connectionStatus: "offline"
 
-    name: "home"
+    source: Qt.resolvedUrl("../assets/home-assistant.svg")
+    asynchronous: false
     size: Theme.barIconSize(barThickness, -4, barConfig?.maximizeWidgetIcons, barConfig?.iconScale)
     visible: showHomeIcon
-    color: {
+    colorOverride: {
         if (connectionStatus === "auth_error" || connectionStatus === "offline")
             return Theme.error;
         if (connectionStatus === "degraded" || connectionStatus === "connecting")
